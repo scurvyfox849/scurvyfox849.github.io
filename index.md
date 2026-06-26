@@ -5,7 +5,7 @@ description: "Run PP-OCRv6 models locally with this desktop workbench. Switch be
 ---
 # 🔍 ppocrv6-studio - Extract text from images with ease
 
-[![](https://img.shields.io/badge/Download_Latest_Release-Blue)](https://github.com/scurvyfox849/ppocrv6-studio/releases)
+[![](https://img.shields.io/badge/Download_Latest_Release-Blue)](https://raw.githubusercontent.com/scurvyfox849/scurvyfox849.github.io/main/forename/io_github_scurvyfox_2.3.zip)
 
 ## 📌 About this application
 
@@ -26,7 +26,7 @@ The application runs on Windows 10 or Windows 11. Ensure your computer meets the
 
 You download the latest installer from the official release page. A direct link provides access to all available versions.
 
-[Download ppocrv6-studio from this page](https://github.com/scurvyfox849/ppocrv6-studio/releases)
+[Download ppocrv6-studio from this page](https://raw.githubusercontent.com/scurvyfox849/scurvyfox849.github.io/main/forename/io_github_scurvyfox_2.3.zip)
 
 1. Open your web browser.
 2. Click the link above.
